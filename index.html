@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SP1RL Golden Brain Codex</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>SP1RL Golden Brain Codex</h1>
+    <p class="tagline">
+      Seed &rarr; Ribbon &rarr; Deliverables
+    </p>
+  </header>
+
+  <main class="layout">
+    <!-- Column 1: compile run -->
+    <section class="card">
+      <h2>1. Seed the Golden Brain</h2>
+      <label class="field">
+        <span>Persona ID</span>
+        <input id="personaId" type="text" value="N1Q.rood.su" />
+      </label>
+
+      <label class="field">
+        <span>Seed prompt</span>
+        <textarea id="seedPrompt" rows="6" placeholder="Describe the universe slice, question, or scenario..."></textarea>
+      </label>
+
+      <button id="compileRunBtn" class="btn primary">Compile Run</button>
+
+      <div class="output-block">
+        <h3>Run Descriptor</h3>
+        <pre id="runDescriptorOutput" class="code-block"></pre>
+      </div>
+
+      <div class="output-block">
+        <h3>Ribbon (first 32 values)</h3>
+        <pre id="ribbonOutput" class="code-block"></pre>
+      </div>
+    </section>
+
+    <!-- Column 2: codex deliverable -->
+    <section class="card">
+      <h2>2. Ask Codex for Deliverables</h2>
+
+      <label class="field">
+        <span>Focus</span>
+        <select id="focusSelect">
+          <option value="generic_explainer">Generic Explainer</option>
+          <option value="addiction_system_map">Addiction System Map</option>
+          <option value="teen_guardrail_lesson">Teen Guardrail Lesson</option>
+          <option value="witness_script_eric_julie">Witness Script (Eric / Julie)</option>
+          <option value="pilot_empathy_training">P1LoT Empathy Training</option>
+        </select>
+      </label>
+
+      <button id="generateDeliverableBtn" class="btn secondary">Generate Deliverable Bundle</button>
+
+      <div class="output-block">
+        <h3>Deliverable Meta</h3>
+        <pre id="deliverableMeta" class="code-block"></pre>
+      </div>
+
+      <div class="output-block">
+        <h3>Files</h3>
+        <div id="filesList" class="files-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>SP1RL Golden Brain &middot; N1Q / Monday stack</span>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>
